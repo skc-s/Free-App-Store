@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://skc-s.github.io/Free-App-Store/sitemap.xml
