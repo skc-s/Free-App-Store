@@ -1,4 +1,4 @@
-const CACHE_NAME = "free-app-shell-v39";
+const CACHE_NAME = "free-app-shell-v40";
 const APP_SHELL = [
   "./",
   "./index.html",
